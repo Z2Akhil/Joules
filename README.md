@@ -39,7 +39,13 @@ Works on any Android device running Android 5.0 (API 21) or higher.
 
 ## Screenshots
 
-_Coming soon_
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/29839e6f-d3fb-400b-9d42-4b2b825a8fc7" width="220" />
+  <img src="https://github.com/user-attachments/assets/ee9a9e58-96c0-4711-ae84-294dfbf1d577" width="220" />
+  <img src="https://github.com/user-attachments/assets/2bc968ba-5e35-4bcc-9274-c43e2f4b4b59" width="220" />
+  <img src="https://github.com/user-attachments/assets/fc19cad6-ab7d-4fb2-b865-8472b8e8e97b" width="220" />
+</p>
+
 
 ---
 
